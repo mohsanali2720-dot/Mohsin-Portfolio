@@ -1,5 +1,6 @@
 import { useMouseParallax } from '../hooks/useMouseParallax';
 import { portfolio } from '../data/portfolio';
+import { asset } from '../lib/asset';
 
 const { personal } = portfolio;
 const [firstName, ...rest] = personal.name.split(' ');
@@ -13,13 +14,13 @@ function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-200 ease-out"
         style={{
-          backgroundImage: 'url(/assets/hero-bg.png)',
+          backgroundImage: `url(${asset('assets/hero-bg.png')})`,
           transform: `translate(${mouse.x * 0.3}px, ${mouse.y * 0.3}px) scale(1.1)`,
         }}
         aria-hidden
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/25" aria-hidden />
-      <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/40 to-transparent" aria-hidden />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-ink/30" aria-hidden />
+      <div className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/45 to-transparent" aria-hidden />
 
       <div
         className="orb-drift pointer-events-none absolute -left-32 top-1/4 h-[36rem] w-[36rem] rounded-full bg-accent/15 blur-[140px]"
@@ -39,8 +40,8 @@ function Hero() {
               Available for work
             </span>
           </div>
-          <p className="hidden text-[11px] font-medium tracking-[0.2em] text-muted uppercase md:block">
-            Lahore · Pakistan
+          <p className="text-[11px] font-medium tracking-[0.2em] text-muted uppercase">
+            {personal.yearsLabel} · Lahore, Pakistan
           </p>
         </div>
 
@@ -54,17 +55,17 @@ function Hero() {
         </h1>
 
         <div className="hero-enter-delay-2 mt-8 flex flex-col gap-8 md:mt-10 md:flex-row md:items-end md:justify-between">
-          <p className="max-w-md text-base leading-relaxed text-fog md:text-lg">
+          <p className="max-w-xl text-base leading-relaxed text-fog md:text-lg">
             {personal.tagline}
           </p>
 
           <div className="hero-enter-delay-3 flex flex-wrap items-center gap-3">
             <a
-              href="#projects"
+              href="#showcase"
               className="inline-flex items-center gap-2 rounded-full bg-sand px-7 py-3.5 text-sm font-semibold text-ink transition hover:bg-accent-bright"
               data-cursor="hover"
             >
-              Explore work
+              View work
               <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>

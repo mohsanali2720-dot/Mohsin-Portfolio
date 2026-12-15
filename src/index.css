@@ -83,6 +83,132 @@ button:focus-visible {
     var(--color-ink);
 }
 
+/* Animated atmosphere */
+.animated-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.backdrop-grid {
+  position: absolute;
+  inset: -20%;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
+  animation: gridDrift 48s linear infinite;
+}
+
+.backdrop-orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(90px);
+  opacity: 0.45;
+  animation: softDrift 22s ease-in-out infinite;
+}
+
+.backdrop-orb-a {
+  width: 28rem;
+  height: 28rem;
+  top: 8%;
+  left: -8%;
+  background: rgba(15, 118, 110, 0.35);
+}
+
+.backdrop-orb-b {
+  width: 22rem;
+  height: 22rem;
+  top: 42%;
+  right: -6%;
+  background: rgba(94, 200, 240, 0.18);
+  animation-delay: -9s;
+}
+
+.backdrop-orb-c {
+  width: 26rem;
+  height: 26rem;
+  bottom: 4%;
+  left: 35%;
+  background: rgba(232, 201, 160, 0.12);
+  animation-delay: -14s;
+}
+
+.backdrop-beam {
+  position: absolute;
+  top: -20%;
+  left: 45%;
+  width: 2px;
+  height: 140%;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(45, 212, 191, 0.18),
+    transparent
+  );
+  transform: rotate(18deg);
+  animation: beamSweep 14s ease-in-out infinite;
+}
+
+.backdrop-particles {
+  position: absolute;
+  inset: 0;
+}
+
+.backdrop-particles span {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(245, 247, 250, 0.55);
+  left: calc(6% + (var(--i) * 5.2%));
+  top: calc(10% + (var(--i) * 4.1%));
+  animation: particleFloat calc(9s + var(--i) * 0.45s) ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.35s);
+  opacity: 0.35;
+}
+
+@keyframes gridDrift {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(72px);
+  }
+}
+
+@keyframes beamSweep {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: translateX(-40px) rotate(18deg);
+  }
+  50% {
+    opacity: 0.7;
+    transform: translateX(60px) rotate(18deg);
+  }
+}
+
+@keyframes particleFloat {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-28px) scale(1.4);
+    opacity: 0.65;
+  }
+}
+
+.showcase-card .browser-screen,
+.capability-tile {
+  will-change: transform;
+}
+
 .grain {
   position: fixed;
   inset: 0;
@@ -434,7 +560,11 @@ button:focus-visible {
   .marquee-track,
   .clip-in,
   .intro-mark span,
-  .intro-line {
+  .intro-line,
+  .backdrop-grid,
+  .backdrop-orb,
+  .backdrop-beam,
+  .backdrop-particles span {
     animation: none !important;
   }
 

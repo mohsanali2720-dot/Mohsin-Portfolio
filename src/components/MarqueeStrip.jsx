@@ -1,13 +1,10 @@
-const ITEMS = [
+import { portfolio } from '../data/portfolio';
+
+const ITEMS = portfolio.marquee || [
   'Dynamics 365 BC',
-  'AL Development',
-  'Payroll Modules',
-  'Workflow & Approvals',
-  'POS · .NET 8',
-  'ZATCA Integration',
-  'API Integrations',
-  'Dynamics AX 2012',
-  'SSRS · RDLC',
+  'Point of Sale',
+  'Power BI',
+  'Chart of Accounts',
 ];
 
 function MarqueeStrip() {

@@ -8,6 +8,9 @@ const projects = portfolio.projects || [];
 const filters = [
   { id: 'all', label: 'All' },
   { id: 'bc', label: 'Business Central' },
+  { id: 'pos', label: 'POS' },
+  { id: 'reporting', label: 'Power BI' },
+  { id: 'crm', label: 'CRM' },
   { id: 'dev', label: 'Development' },
 ];
 
@@ -88,7 +91,13 @@ function Projects() {
                     alt=""
                   />
                   <span className="absolute left-4 top-14 rounded-full bg-ink/75 px-3 py-1 text-[10px] font-semibold tracking-widest text-sand uppercase backdrop-blur-md lg:top-16">
-                    {project.category === 'bc' ? 'Business Central' : 'Development'}
+                    {{
+                      bc: 'Business Central',
+                      pos: 'Point of Sale',
+                      reporting: 'Power BI',
+                      crm: 'Custom CRM',
+                      dev: 'Development',
+                    }[project.category] || project.category}
                   </span>
                 </div>
 

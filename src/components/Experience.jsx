@@ -16,25 +16,28 @@ function Experience() {
       </p>
 
       <div className="relative mx-auto max-w-[1400px]">
-        <ScrollReveal className="mb-16 max-w-2xl lg:mb-24">
-          <p className="section-kicker mb-4">Career</p>
+        <ScrollReveal className="mb-16 max-w-3xl lg:mb-24">
+          <p className="section-kicker mb-4">Career · 5+ years</p>
           <h2 className="section-title text-4xl md:text-5xl lg:text-6xl">
             Where I&apos;ve
             <br />
             made impact.
           </h2>
+          <p className="section-lede mt-6">
+            From custom .NET and POS foundations through Dynamics AX into Business Central consulting — five years of ERP, retail, reporting, and integration delivery.
+          </p>
         </ScrollReveal>
 
         <div className="space-y-0">
           {experience.map((job, idx) => (
             <ScrollReveal
-              key={idx}
-              stagger={idx * 80}
+              key={`${job.company}-${idx}`}
+              stagger={Math.min(idx * 60, 180)}
               className="group grid gap-6 border-t border-line py-12 lg:grid-cols-12 lg:gap-10 lg:py-16"
             >
               <div className="lg:col-span-3">
                 <p className="font-display text-sm font-semibold tracking-wide text-sand">
-                  0{idx + 1}
+                  {String(idx + 1).padStart(2, '0')}
                 </p>
                 <time className="mt-3 block text-sm text-muted">{job.period}</time>
                 <p className="mt-1 text-sm text-muted">{job.location}</p>
@@ -71,7 +74,7 @@ function Experience() {
               </div>
 
               <ul className="space-y-3 lg:col-span-5">
-                {job.points.slice(0, 5).map((point, i) => (
+                {job.points.map((point, i) => (
                   <li key={i} className="flex gap-3 text-sm leading-relaxed text-muted">
                     <span className="mt-2 h-px w-4 shrink-0 bg-sand" aria-hidden />
                     {point}

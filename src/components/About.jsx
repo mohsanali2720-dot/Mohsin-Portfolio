@@ -2,6 +2,7 @@ import ScrollReveal from './ScrollReveal';
 import { portfolio } from '../data/portfolio';
 
 const { about, personal } = portfolio;
+const paragraphs = about.body.split('\n\n').filter(Boolean);
 
 function About() {
   return (
@@ -27,29 +28,26 @@ function About() {
                 src={personal.image}
                 alt={personal.name}
                 className="h-48 w-40 rounded-2xl object-cover opacity-90 grayscale transition duration-700 hover:grayscale-0"
-                onError={(e) => {
-                  e.target.src =
-                    'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=500&fit=crop';
-                }}
               />
             </div>
           </div>
 
           <div className="lg:col-span-7 lg:col-start-6">
             <p className="text-xl leading-relaxed text-fog md:text-2xl md:leading-relaxed">
-              {about.body.split('\n\n')[0]}
+              {paragraphs[0]}
             </p>
-            {about.body.split('\n\n')[1] && (
-              <p className="mt-6 text-base leading-relaxed text-muted md:text-lg">
-                {about.body.split('\n\n')[1]}
+            {paragraphs.slice(1).map((p) => (
+              <p key={p.slice(0, 24)} className="mt-6 text-base leading-relaxed text-muted md:text-lg">
+                {p}
               </p>
-            )}
+            ))}
 
-            <div className="mt-14 grid grid-cols-2 gap-8 border-t border-line pt-8 sm:grid-cols-3">
+            <div className="mt-14 grid grid-cols-2 gap-8 border-t border-line pt-8 sm:grid-cols-4">
               {[
-                { n: '03+', l: 'Years experience' },
-                { n: 'AL', l: 'Core specialty' },
+                { n: '05+', l: 'Years experience' },
+                { n: 'POS', l: '.NET & Mobile' },
                 { n: 'BC', l: 'Dynamics 365' },
+                { n: 'PBI', l: 'Reporting' },
               ].map((s) => (
                 <div key={s.l}>
                   <p className="font-display text-3xl font-bold text-snow md:text-4xl">{s.n}</p>
