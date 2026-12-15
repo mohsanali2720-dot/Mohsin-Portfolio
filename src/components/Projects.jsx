@@ -34,13 +34,13 @@ function Projects() {
         className="pointer-events-none absolute -right-2 top-16 font-display text-[clamp(6rem,18vw,14rem)] font-extrabold leading-none text-white/[0.03] select-none"
         aria-hidden
       >
-        03
+        04
       </p>
 
       <div className="relative mx-auto max-w-[1400px]">
         <ScrollReveal className="mb-12 flex flex-col gap-8 lg:mb-20 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-xl">
-            <p className="section-kicker mb-4">Selected work</p>
+            <p className="section-kicker mb-4">Project index</p>
             <h2 className="section-title text-4xl md:text-5xl lg:text-6xl">
               Builds &
               <br />
