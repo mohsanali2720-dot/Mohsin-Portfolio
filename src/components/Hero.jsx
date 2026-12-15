@@ -10,7 +10,7 @@ function Hero() {
   const mouse = useMouseParallax(10);
 
   return (
-    <section className="relative flex min-h-[88svh] flex-col justify-end overflow-hidden px-6 pb-10 pt-22 lg:min-h-[86svh] lg:px-10 lg:pb-12">
+    <section className="relative flex min-h-[88svh] flex-col justify-end overflow-hidden px-6 pb-10 pt-24 lg:min-h-[86svh] lg:px-10 lg:pb-12">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-200 ease-out"
         style={{
