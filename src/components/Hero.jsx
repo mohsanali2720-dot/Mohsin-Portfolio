@@ -10,7 +10,7 @@ function Hero() {
   const mouse = useMouseParallax(10);
 
   return (
-    <section className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden px-6 pb-14 pt-28 lg:px-10 lg:pb-16">
+    <section className="relative flex min-h-[78svh] flex-col justify-end overflow-hidden px-6 pb-8 pt-24 lg:min-h-[72svh] lg:px-10 lg:pb-10">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat transition-transform duration-200 ease-out"
         style={{
@@ -33,34 +33,34 @@ function Hero() {
       />
 
       <div className="relative z-10 mx-auto w-full max-w-[1400px]">
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 hero-enter">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-3 hero-enter">
           <div className="inline-flex items-center gap-2.5">
             <span className="live-dot" aria-hidden />
-            <span className="text-[11px] font-semibold tracking-[0.22em] text-fog uppercase">
+            <span className="text-[10px] font-semibold tracking-[0.22em] text-fog uppercase">
               Available for work
             </span>
           </div>
-          <p className="text-[11px] font-medium tracking-[0.2em] text-muted uppercase">
+          <p className="text-[10px] font-medium tracking-[0.2em] text-muted uppercase">
             {personal.yearsLabel} · {personal.location}
           </p>
         </div>
 
-        <div className="grid items-end gap-10 lg:grid-cols-12 lg:gap-12">
+        <div className="grid items-end gap-8 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-7">
-            <p className="hero-enter-delay section-kicker mb-4">{personal.title}</p>
-            <h1 className="hero-enter-delay giant-type clip-in text-[clamp(2.8rem,9vw,7.5rem)] text-snow">
-              <span className="block">{firstName}</span>
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-accent-bright via-sand to-azure">
+            <p className="hero-enter-delay section-kicker mb-3">{personal.title}</p>
+            <h1 className="hero-enter-delay font-display clip-in text-[clamp(2rem,5.5vw,3.75rem)] font-bold leading-[1.05] tracking-tight text-snow">
+              <span>{firstName} </span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-bright via-sand to-azure">
                 {lastName}
               </span>
             </h1>
-            <p className="hero-enter-delay mt-4 text-lg font-medium text-sand md:text-xl">
+            <p className="hero-enter-delay mt-2 text-sm font-medium text-sand md:text-base">
               ({personal.roleLabel})
             </p>
-            <p className="hero-enter-delay-2 mt-6 max-w-2xl text-base leading-relaxed text-fog md:text-lg">
+            <p className="hero-enter-delay-2 mt-4 max-w-2xl text-sm leading-relaxed text-fog md:text-base">
               {personal.tagline}
             </p>
-            <div className="hero-enter-delay-3 mt-8 flex flex-wrap items-center gap-3">
+            <div className="hero-enter-delay-3 mt-6 flex flex-wrap items-center gap-3">
               <a
                 href="#showcase"
                 className="inline-flex items-center gap-2 rounded-full bg-sand px-7 py-3.5 text-sm font-semibold text-ink transition hover:bg-accent-bright"
@@ -105,24 +105,24 @@ function Hero() {
               ].map((s) => (
                 <div
                   key={s.l}
-                  className="rounded-2xl border border-line bg-panel/55 px-4 py-4 backdrop-blur-sm"
+                  className="rounded-xl border border-line bg-panel/55 px-3.5 py-3 backdrop-blur-sm"
                 >
-                  <p className="font-display text-2xl font-bold text-snow">{s.n}</p>
-                  <p className="mt-1 text-xs text-muted">{s.l}</p>
+                  <p className="font-display text-xl font-bold text-snow">{s.n}</p>
+                  <p className="mt-0.5 text-[11px] text-muted">{s.l}</p>
                 </div>
               ))}
             </div>
             {certifications.length > 0 && (
-              <div className="mt-3 space-y-2">
+              <div className="mt-2.5 space-y-2">
                 {certifications.map((cert) => (
                   <div
                     key={cert.credentialId}
-                    className="rounded-2xl border border-line bg-ink/55 px-4 py-3 backdrop-blur-sm"
+                    className="rounded-xl border border-line bg-ink/55 px-3.5 py-2.5 backdrop-blur-sm"
                   >
-                    <p className="text-[10px] font-semibold tracking-[0.18em] text-sand uppercase">
+                    <p className="text-[9px] font-semibold tracking-[0.18em] text-sand uppercase">
                       Microsoft Certified
                     </p>
-                    <p className="mt-1 text-sm font-semibold text-snow">{cert.name}</p>
+                    <p className="mt-1 text-xs font-semibold text-snow md:text-sm">{cert.name}</p>
                   </div>
                 ))}
               </div>

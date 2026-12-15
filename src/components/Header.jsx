@@ -29,10 +29,10 @@ function Header() {
           : 'bg-transparent border-b border-transparent'
       }`}
     >
-      <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-5 lg:px-10">
+      <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-3.5 lg:px-10">
         <a
           href="#"
-          className="font-display text-lg font-bold tracking-tight text-snow transition-colors hover:text-accent-bright"
+          className="font-display text-base font-bold tracking-tight text-snow transition-colors hover:text-accent-bright"
           data-cursor="hover"
         >
           Rana Mohsin<span className="text-sand">.</span>
