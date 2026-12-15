@@ -4,11 +4,10 @@ import MarqueeStrip from './components/MarqueeStrip'
 import About from './components/About'
 import Capabilities from './components/Capabilities'
 import Experience from './components/Experience'
-import FeaturedCaseStudy from './components/FeaturedCaseStudy'
 import Showcase from './components/Showcase'
+import Certifications from './components/Certifications'
 import ChartOfAccounts from './components/ChartOfAccounts'
 import IntegrationFlow from './components/IntegrationFlow'
-import Projects from './components/Projects'
 import Education from './components/Education'
 import Skills from './components/Skills'
 import Contact from './components/Contact'
@@ -37,11 +36,10 @@ function App() {
         <About />
         <Capabilities />
         <Experience />
-        <FeaturedCaseStudy />
         <Showcase />
+        <Certifications />
         <ChartOfAccounts />
         <IntegrationFlow />
-        <Projects />
         <Education />
         <Skills />
         <Contact />

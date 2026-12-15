@@ -34,12 +34,12 @@ function PageIntro() {
       <div className="text-center">
         <p className="intro-mark">
           <span>
-            MA<span className="text-sand">.</span>
+            RM<span className="text-sand">.</span>
           </span>
         </p>
         <div className="intro-line mx-auto" />
         <p className="mt-4 text-[11px] font-semibold tracking-[0.28em] text-muted uppercase">
-          Mohsin Ali
+          Rana Mohsin
         </p>
       </div>
     </div>

@@ -1,5 +1,5 @@
 /**
- * Portfolio — Mohsin Ali
+ * Portfolio — Rana Mohsin (Technical Consultant)
  * Single source of truth for homepage content.
  */
 
@@ -7,11 +7,15 @@ import { asset } from '../lib/asset';
 
 export const portfolio = {
   personal: {
-    name: 'Mohsin Ali',
+    name: 'Rana Mohsin',
+    displayName: 'Rana Mohsin (Technical Consultant)',
+    shortBrand: 'Rana Mohsin',
     title: 'Technical Consultant — Dynamics 365 Business Central',
+    roleLabel: 'Technical Consultant',
     yearsLabel: '5+ Years Experience',
+    location: 'Islamabad, Pakistan',
     tagline:
-      'Five years building ERP, Point of Sale, .NET integrations, Power BI reporting, Chart of Accounts, and custom CRM workflows that keep real businesses running.',
+      'Five years building ERP, Point of Sale, .NET integrations, Power BI reporting, Chart of Accounts, mobile POS, and custom CRM workflows that keep real businesses running.',
     image: asset('assets/avatar.png'),
     resumeUrl: '#',
     github: 'https://github.com/mohsanali2720-dot/Mohsin-Portfolio',
@@ -19,20 +23,37 @@ export const portfolio = {
     twitter: '',
   },
 
+  certifications: [
+    {
+      name: 'Power BI Data Analyst Associate',
+      issuer: 'Microsoft',
+      issued: 'Jul 2026',
+      expires: 'Aug 2027',
+      credentialId: '3D5BE12CB2CE3CCE',
+    },
+    {
+      name: 'Dynamics 365 Business Central Developer Associate',
+      issuer: 'Microsoft',
+      issued: 'Jun 2026',
+      expires: 'Jul 2027',
+      credentialId: 'FB8B9A20287DE8A1',
+    },
+  ],
+
   about: {
     heading: 'About Me',
-    body: `I am a Technical Consultant and Business Central developer with over five years of hands-on delivery across Microsoft Dynamics AX 2012, Dynamics 365 Business Central, Point of Sale platforms, custom .NET software, Power BI reporting, Chart of Accounts design, and ERP–CRM integrations.
+    body: `I am Rana Mohsin, a Technical Consultant and Business Central developer with over five years of hands-on delivery across Microsoft Dynamics AX 2012, Dynamics 365 Business Central, Point of Sale platforms, custom .NET software, Power BI reporting, Chart of Accounts design, mobile application integration, and ERP–CRM integrations.
 
 My work spans AL extensions, payroll engines, workflow and approval automation, ZATCA-ready document flows, wholesale operations, and mobile POS connectivity into Business Central. I design posting setups, subledgers, and General Ledger structures so operational transactions land cleanly in finance.
 
-I ship production SaaS POS dashboards, cashier checkout experiences, inventory and purchase modules, and executive analytics that leadership teams actually use. The focus is always the same: reliable ERP customization, clean integrations, and reporting that turns daily transactions into clear decisions.`,
+I ship production SaaS POS dashboards, cashier checkout experiences, mobile selling apps, inventory and purchase modules, and executive analytics that leadership teams actually use. The focus is always the same: reliable ERP customization, clean integrations, and reporting that turns daily transactions into clear decisions.`,
   },
 
   experience: [
     {
       company: 'TMR Consult',
       role: 'Technical Consultant — Business Central',
-      location: 'Lahore, Pakistan',
+      location: 'Islamabad, Pakistan',
       period: 'Dec 2025 – Present',
       website: 'https://www.linkedin.com/company/tmr-consulting-pvt.-limited',
       logo: asset('assets/tmr-logo.png'),
@@ -54,7 +75,7 @@ I ship production SaaS POS dashboards, cashier checkout experiences, inventory a
     {
       company: 'PointofIT',
       role: 'Microsoft Dynamics 365 Business Central Developer',
-      location: 'Lahore, Pakistan',
+      location: 'Islamabad, Pakistan',
       period: 'Feb 2024 – Dec 2025',
       website: 'https://www.linkedin.com/company/pointofit',
       logo: asset('assets/pointofit-logo.svg'),
@@ -76,7 +97,7 @@ I ship production SaaS POS dashboards, cashier checkout experiences, inventory a
     {
       company: 'Khalis Group of Companies (Tahir Omer Industries Limited)',
       role: 'ERP — Microsoft Dynamics AX 2012',
-      location: 'Lahore, Pakistan',
+      location: 'Islamabad, Pakistan',
       period: 'Jan 2023 – Jan 2024',
       website: '#',
       logo: asset('assets/khalis-logo.svg'),
@@ -98,7 +119,7 @@ I ship production SaaS POS dashboards, cashier checkout experiences, inventory a
     {
       company: 'Independent Delivery — Custom Software & .NET',
       role: 'Custom Software / POS & Integration Developer',
-      location: 'Lahore, Pakistan',
+      location: 'Islamabad, Pakistan',
       period: '2021 – 2022',
       website: '#',
       logo: asset('assets/microsoft-logo.svg'),
@@ -434,7 +455,7 @@ I ship production SaaS POS dashboards, cashier checkout experiences, inventory a
       'Open to Business Central, POS, Power BI, and ERP integration roles with serious delivery teams. Reach out for collaborations or opportunities.',
     email: 'ranamohsanali3@gmail.com',
     phone: '+92 303 2720768',
-    location: 'Johar Town, Lahore, Pakistan',
+    location: 'Islamabad, Pakistan',
     linkedin: 'https://www.linkedin.com/in/rana-mohsin-technical-consultant-84283227a/',
   },
 
@@ -442,13 +463,13 @@ I ship production SaaS POS dashboards, cashier checkout experiences, inventory a
     { href: '#about', label: 'About' },
     { href: '#experience', label: 'Experience' },
     { href: '#showcase', label: 'Work' },
+    { href: '#certifications', label: 'Certifications' },
     { href: '#architecture', label: 'Architecture' },
-    { href: '#skills', label: 'Skills' },
     { href: '#contact', label: 'Contact' },
   ],
 
   footer: {
-    text: '© {year} Mohsin Ali. All rights reserved.',
+    text: '© {year} Rana Mohsin. All rights reserved.',
     showCredits: false,
   },
 

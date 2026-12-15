@@ -6,55 +6,39 @@ const paragraphs = about.body.split('\n\n').filter(Boolean);
 
 function About() {
   return (
-    <section id="about" className="relative overflow-hidden border-t border-line px-6 py-28 lg:px-10 lg:py-36">
-      <p
-        className="pointer-events-none absolute -right-4 top-16 font-display text-[clamp(6rem,18vw,14rem)] font-extrabold leading-none text-white/[0.03] select-none lg:right-10"
-        aria-hidden
-      >
-        01
-      </p>
-
+    <section id="about" className="relative overflow-hidden border-t border-line px-6 py-24 lg:px-10 lg:py-28">
       <ScrollReveal className="relative mx-auto max-w-[1400px]">
-        <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
+        <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <p className="section-kicker mb-4">About</p>
-            <h2 className="section-title text-4xl md:text-5xl lg:text-6xl">
+            <h2 className="section-title text-4xl md:text-5xl">
               Building ERP
               <br />
               <span className="text-sand">that ships.</span>
             </h2>
-            <div className="mt-10 hidden lg:block">
+            <p className="mt-5 text-sm text-muted">
+              {personal.displayName}
+              <br />
+              {personal.location}
+            </p>
+            <div className="mt-8">
               <img
                 src={personal.image}
                 alt={personal.name}
-                className="h-48 w-40 rounded-2xl object-cover opacity-90 grayscale transition duration-700 hover:grayscale-0"
+                className="h-52 w-44 rounded-2xl object-cover opacity-90 grayscale transition duration-700 hover:grayscale-0"
               />
             </div>
           </div>
 
-          <div className="lg:col-span-7 lg:col-start-6">
+          <div className="lg:col-span-8">
             <p className="text-xl leading-relaxed text-fog md:text-2xl md:leading-relaxed">
               {paragraphs[0]}
             </p>
             {paragraphs.slice(1).map((p) => (
-              <p key={p.slice(0, 24)} className="mt-6 text-base leading-relaxed text-muted md:text-lg">
+              <p key={p.slice(0, 24)} className="mt-5 text-base leading-relaxed text-muted md:text-lg">
                 {p}
               </p>
             ))}
-
-            <div className="mt-14 grid grid-cols-2 gap-8 border-t border-line pt-8 sm:grid-cols-4">
-              {[
-                { n: '05+', l: 'Years experience' },
-                { n: 'POS', l: '.NET & Mobile' },
-                { n: 'BC', l: 'Dynamics 365' },
-                { n: 'PBI', l: 'Reporting' },
-              ].map((s) => (
-                <div key={s.l}>
-                  <p className="font-display text-3xl font-bold text-snow md:text-4xl">{s.n}</p>
-                  <p className="mt-1 text-sm text-muted">{s.l}</p>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </ScrollReveal>

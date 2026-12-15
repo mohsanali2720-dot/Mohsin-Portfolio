@@ -35,7 +35,7 @@ function Header() {
           className="font-display text-lg font-bold tracking-tight text-snow transition-colors hover:text-accent-bright"
           data-cursor="hover"
         >
-          Mohsin Ali<span className="text-sand">.</span>
+          Rana Mohsin<span className="text-sand">.</span>
         </a>
 
         <ul className="hidden items-center gap-8 lg:flex">

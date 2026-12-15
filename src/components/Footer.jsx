@@ -10,7 +10,7 @@ function Footer() {
     <footer className="border-t border-line px-6 py-8 lg:px-10">
       <div className="mx-auto flex max-w-[1400px] flex-col items-center justify-between gap-4 sm:flex-row">
         <a href="#" className="font-display text-sm font-bold text-snow" data-cursor="hover">
-          MA<span className="text-sand">.</span>
+          RM<span className="text-sand">.</span>
         </a>
         <p className="text-xs text-muted md:text-sm">{text}</p>
         <a
