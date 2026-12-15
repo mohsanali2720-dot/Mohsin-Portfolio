@@ -29,21 +29,21 @@ function Header() {
           : 'bg-transparent border-b border-transparent'
       }`}
     >
-      <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-3.5 lg:px-10">
+      <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-2 lg:px-10">
         <a
           href="#"
-          className="font-display text-base font-bold tracking-tight text-snow transition-colors hover:text-accent-bright"
+          className="font-display text-sm font-bold tracking-tight text-snow transition-colors hover:text-accent-bright"
           data-cursor="hover"
         >
           Rana Mohsin<span className="text-sand">.</span>
         </a>
 
-        <ul className="hidden items-center gap-8 lg:flex">
+        <ul className="hidden items-center gap-6 lg:flex">
           {nav.map(({ href, label }) => (
             <li key={href}>
               <a
                 href={href}
-                className="text-[13px] font-medium tracking-wide text-muted transition-colors hover:text-snow"
+                className="text-[12px] font-medium tracking-wide text-muted transition-colors hover:text-snow"
                 data-cursor="hover"
               >
                 {label}
@@ -54,7 +54,7 @@ function Header() {
 
         <a
           href="#contact"
-          className="hidden rounded-full border border-white/15 px-5 py-2 text-[13px] font-semibold text-snow transition hover:border-sand hover:text-sand lg:inline-flex"
+          className="hidden rounded-full border border-white/15 px-4 py-1.5 text-[12px] font-semibold text-snow transition hover:border-sand hover:text-sand lg:inline-flex"
           data-cursor="hover"
         >
           Let&apos;s talk
